@@ -1,0 +1,63 @@
+/*
+ C++ program that reads
+ in a text file and counts the frequency
+ of each word. Display the top 10 most frequent words.
+ Programmer: Little Zuck
+University: College Of Informatics & Virtual Education (CIVE)
+*/
+#include <iostream>
+#include <fstream>
+#include <string>
+#include <unordered_map>
+#include <vector>
+#include <algorithm>
+using namespace std;
+int main() {
+    // Create an unordered map to store the frequency of each word
+    unordered_map<string,int> wordFreq;
+
+    // Open the input file
+    ifstream inFile("article.txt");
+    if (!inFile.is_open()) {
+        cerr << "Oops!! file not found!" << endl;
+        return 1;
+    }
+
+    // Read in each word and update its frequency in the map
+    string word;
+    while (inFile >> word) {
+        // Convert word to lowercase to avoid case sensitivity
+        transform(word.begin(), word.end(), word.begin(), ::tolower);
+
+        // Remove any non-alphanumeric characters from the word
+        word.erase(remove_if(word.begin(), word.end(), [](char c) { return !isalnum(c); }), word.end());
+
+        // Update the frequency of the word in the map
+        if (wordFreq.find(word) != wordFreq.end()) {
+            wordFreq[word]++;
+        } else {
+            wordFreq[word] = 1;
+        }
+    }
+    // Close the input file
+    inFile.close();
+
+    // Create a vector of pairs (word, frequency) from the unordered map
+    vector<pair<string, int>> wordFreqVec(wordFreq.begin(), wordFreq.end());
+
+    // Sort the vector in descending order of frequency
+    sort(wordFreqVec.begin(), wordFreqVec.end(), [](const pair<string, int>& a, const pair<string, int>& b) { return a.second > b.second; });
+
+    // Display the top 10 most frequent words
+    cout << "Top 10 most frequent words:" << endl;
+    int count = 0;
+    for (const auto& pair : wordFreqVec) {
+        cout << pair.first << ": " << pair.second << endl;
+        count++;
+        if (count >= 10) {
+            break;
+        }
+    }
+
+    return 0;
+}

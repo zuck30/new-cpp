@@ -1,0 +1,61 @@
+FAHAMU KWANINI UNATAKIWA KUJIFUNZA KUANDIKA PROGRAM ZA KOMPYUTA
+
+Coding na Programing ni moja ya mambo muhimu kwenye software development industries (viwanda au makampuni ya kutengeneza program za kompyuta).Coding ni kitendo cha kuandika code kutoka kwenye lugha moja inayotumika kuprogramu kompyuta (high level programming language) na kwenda kwenye lugha nyingine ambayo kompyuta itaweza kuilewa code hiyo iliyoandikwa na ifanye maamuzi.Code ni maelekezo yanayoandikwa na mwandishi wa programu za kompyuta ili kutatua tatizo fulani au kuipa maelekezo kompyuta ni nini unataka ikufanyie.Programming ni mchakato wa kuandaa na kuja na suluhisho la tatizo ili kutatua tatizo hilo kwa kufanya coding.
+
+Ili kuwa mwandishi wa programu za kompyuta inabidi uwe na uwezo wa kuandika na kusoma code katika lugha mbalimbali za kuandikia programu za kompyuta kama C, C++, Python, Java, Javascript, Ruby na kadhalika.Kufanya coding ni hatua ya awali kabisa ya kutengeneza programu za kompyuta, kufanya programming ni zaidi ya hapo,programming huanza na kufahamu nini ni tatizo ambalo linahitaji kutatuliwa kwa program ya kompyuta itakayoenda kutengenezwa,kukusanya mahitaji ya kutafutia suluhisho la tatizo hilo, kupanga kuandika code na hatimaye kuja na programu ambayo itatua tatizo ambalo mwandishi wa programu hiyo aliliona awali.
+
+Lengo la awali la kufanya coding ni kurahisisha mawasiliano kati ya mwandishi wa programu au mtu yeyote atakayeitumia programu na kompyuta(mashine).Programming inahusisha kuandika code ambazo mtu anaweza akazisoma na kuzielewa kwenda katika lugha ambayo kompyuta itaweza kuielewa yaani 0s na 1s(sifuri na moja au binary). Labda unajiuliza je ni kitu gani hutafsiri code zilizoandikwa kwenye lugha ambayo mwandishi wa programu anaweza kuisoma na kuielewa na kwenda kwenye lugha ya kompyuta, sifuri na moja(0s and 1s). Jibu lipo, Compiler! Compiler ni programu ya komputa au kifaa ambacho hutafsiri code kutoka kwenye lugha kama C au Java na kuzipeleka kwenye lugha ya kompyuta.
+
+Je tunaweza kufanya makosa wakati tunaandika code? Ndio, na ili kupunguza na kuepusha kufanya makosa wakati tunaandika code tunafanya kitu kinachoitwa Debugging. Debugging ni kitendo cha kukagua na kutafuta makosa yoyote kwenye code zetu wakati tunaziandika. Haitoshei hapo pia hufanyika software testing, sio kila code utakayoandika itakuwa sahihi,code inaweza ikakuharibikia mbeleni kama usipokuwa makini kupunguza makosa na kufanya software testing wakati unaandika programu yako.
+
+Zipo hatua 3 ambazo unaweza kuzifuata ili kukagua makosa kwenye code. Hatua ya kwanza chunguza kwa makini vizuri kila hatua na kila code unayoandika, hatua ya pili ni kufanya utambuzi, tambua ni wapi umekosea na hatua ya tatu ni kutatua tatizo,kama unaweza kufuta code yote na uandike code itakayofanya kazi ni vizuri ukafanya hivyo. Sifa mojawapo wa mwandishi mzuri wa programu za kompyuta ni kuwa na fikra zilizofunguka kukaribisha mawazo mapya(open minded) na cha muhimu zaidi unaweza kuandika code nzuri lakini zisisuluhishe tatizo, unachotakiwa kufanya ni kuandika code ambayo itatatua tatizo.
+Mfano: Andika programu ya kukaanga yai.
+{
+1.Chukua yai
+2.Vunja yai kwenye chombo
+3.Weka chumvi kwa kiasi
+4.Kama kuna viungo vingine weka kama hakuna koroga
+5.Washa jiko
+6.Bandika frying pan kwenye jiko
+7.Weka mafuta kwenye frying pan na subiri kwa dakika moja
+8.Kaanga yai
+}
+
+Subscribe na unijibu kwenye Email yangu maswali haya matatu yafuatayo.
+1. Andika programu ya kupika ugali.
+
+2. Andika programu ya kufua nguo.
+
+3. Andika programu itakayoonesha namba shufwa kuanzia 1 hadi 10.
+Hint: Namba shufwa ni namba inayogawanyika kwa 2 bila kubaki au kubaki sifuri.
+
+Lugha za zinazotumika kuandikia programu za kompyuta
+
+    Javascript
+
+    Javascript ni lugha ngumu tofauti na java na python,lakini kama mwandishi wa programu za komputa ni lazima na inafaa kujifunza na kuijua kwa sababu ipo kila mahali. Popote utakapoenda ni ngumu sana kutokuta Javascript inatumika. Javascript inatumika sana kwenye website. Facebook imeandikwa kwa Javascript upande wa front-end, kwenye upande wa chat imetumika Erlang na huku upande wa back-end ikitumika PHP.
+    Java
+
+    Java inatumika sana kwenye majukwaa mbalimbali.Java hutumika kutengeneza Application za kwenye desktop, za kwenye web na sanasana Application za android. Java ni muhimu pia kuifahamu kwa sababu waandishi wengi wa programu za kompyuta kwa java wapo wengi hivyo inakuwa ni rahisi zaidi kushirikiana na kupata msaada kutoka kwa wengine. Mfano wa programu zilizoandikwa kwa java ni Maestro Mars Rover, Wikipedia, Minecraft, Integrated Genome Browser, BioJava, VisibleTesla, Uber, Amazon, LinkedIn, Spotify na Netflix.
+    C
+
+    C inahitaji hali kubwa sana ya usahihi na sio ngumu kiivyo.C ni lugha inayotumika sana kuandika Application za kwenye kompyuta na Operating system. Mfano wa programu iliyoandikwa kwa kutumia C ni Linux Operating system na fundi mkali wa code Linus Torvalds baada ya kuchukizwa na Windows Operating system.
+    C++
+
+    C++ inazidi kupanda na kushika kasi,2018 ilikua juu zaidi sana na inazidi kuendelea kupanda C++ ni C iliyoongezwa concept nyingine na maboresho kadhaa ambayo hayakuwepo kwenye C Mfano wa programu iliyoandikwa na C++ ni game ya CALL of DUTY na PUBG
+    C#
+
+    C# (C- sharp) iliundwa na Anders Hejlsberg na ilianzishwa tarehe 1 Julai 2000 ndani ya kampuni ya Microsoft. Leo hii tunatumia C-sharp 8.0. Ilikuja baada ya lugha ya C++. C sharp pia inatumika kudevelop dynamic websites hususani ndani ya enterprise companies.
+    Python
+
+    Kama ndio unaanza kujifunza programming ni vema ukaanza kujifunza Python kwa sababu ni rashisi na itakurahisishia maisha.Python hutumika kwenye Machine learning, Data analysis, Robotics, Artificial intelligence na Cybersecuriy. Mfano wa programu kubwa iliyoandikwa na python ni youtube, Spotify, Netflix,Reddit, Pinterest,Dropbox,Quora na Istagram.
+    Ruby
+
+    Ruby ilitengenezwa kwa ajili ya kuongeza urahisi na ufanisi kwenye programming. Ruby ni nzuri kwa kuandika programu za kwenye desktop,website,web server na data processing. Mfano wa programu zilizoandikwa kwa kutumia Ruby ni AirBnB, Basecamp, Github, Crazy Egg na Shopify.
+    Kotlin
+
+    Kotlin haina tofauti sana na java, Kotlin inatumika kuandika Application za android na za web pia.
+    PHP
+
+    PHP inatumika kwenye website na inafanya kazi kwenye Operating systems karibia zote Microsoft Windows, Linux, MacOS na Unix
+

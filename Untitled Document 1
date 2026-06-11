@@ -1,0 +1,63 @@
+#include <iostream>
+#include <string>
+using namespace std;
+char grade;
+int score1, score2,score3,score4,score5,score6,score7;
+int total_score = 0;
+float average;
+// Function to get student's scores for all subjects
+void get_student_scores(){
+cout<<" Enter score for subject 1: ";
+cin>>score1;
+cout<<" Enter score for subject 2: ";
+cin>>score2;
+cout<<" Enter score for subject 3: ";
+cin>>score3;
+cout<<" Enter score for subject 4: ";
+cin>>score4;
+cout<<" Enter score for subject 5: ";
+cin>>score5;
+cout<<" Enter score for subject 6: ";
+cin>>score6;
+cout<<" Enter score for subject 7: ";
+cin>>score7;
+}
+void AverageAndGrade(){
+average = (score1 + score2 + score3 + score4 + score5 + score6 + score7) /
+7.0;
+if (average >= 80) {
+grade = 'A';
+} else if (average >= 70) {
+grade = 'B+';
+} else if (average >= 60) {
+grade = 'B';
+} else if (average >= 50) {
+grade = 'C';
+} else if (average >= 40) {
+grade = 'D';
+} else if (average >= 30) {
+grade = 'E';
+} else {
+grade = 'F';
+}
+}
+// Function to calculate average score and display results
+void display_results(){
+// Display table of subject scores and grades
+cout<<endl<<endl;
+cout<<"The average of the score is: "<<"( "<<average<<" )"<<endl;
+cout<<"The grade attained is: "<<"( "<<grade<<" )"<<endl<<endl;
+}
+int main(){
+// Display header for program
+cout<<" ========================================================="<<endl;
+cout<<" FORM 6 NATIONAL RESULTS, IMALAMPAKA HIGH SCHOOL RESULTS"<<endl;
+cout<<" ========================================================="<<endl;
+// Call function to get student scores
+get_student_scores();
+// Call Average and graade function
+AverageAndGrade();
+// Call function to display results
+display_results();
+cout<<" Cp 123 assignment from Sir. *Isaac Mahenge*"<<endl;
+}
